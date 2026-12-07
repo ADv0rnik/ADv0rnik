@@ -1,6 +1,6 @@
 # Hey, I'm Alex Dvornik 👋
 
-🔬 **Scientist · Developer · Problem Solver**
+🔬 **Scientist · Developer · Researcher**
 
 I work at the intersection of **science, data, and software**.
 My main interests are **computational science, modelling, engineering, software development and data analysis**.
